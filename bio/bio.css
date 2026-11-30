@@ -21,3 +21,23 @@
 .bio-social{text-align:center;margin-top:16px}.bio-social a{display:inline-flex;align-items:center;gap:7px;color:#b8c3cf;font-size:10px}.bio-social a:hover{color:#f5c441}.bio-social svg{width:16px;height:16px;fill:none;stroke:#f5c441;stroke-width:1.7}
 .bio-footer{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;padding-top:17px;border-top:1px solid rgba(255,255,255,.09);font-size:7px;letter-spacing:.13em;color:#7f8b9a;text-align:center}.bio-pulse{display:inline-block;flex:0 0 6px}
 @media(max-width:380px){.bio-shell{width:calc(100% - 28px);padding-top:23px}.bio-location{font-size:7px}.bio-intro h1{font-size:43px}.bio-link{padding-inline:11px}.bio-link-copy b{font-size:17px}}
+.bio-link{width:100%;font:inherit;text-align:left;color:inherit;cursor:pointer;}
+.bio-link-primary{font-family:Inter,Arial,sans-serif;}
+.bio-modal{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;padding:17px;}
+.bio-modal.is-open{display:flex;}
+.bio-modal-backdrop{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:rgba(2,4,9,.8);backdrop-filter:blur(5px);cursor:pointer;}
+.bio-modal-panel{position:relative;z-index:1;width:min(100%,460px);max-height:min(92vh,760px);overflow:auto;padding:28px 23px;background:linear-gradient(145deg,#121d2c,#0b111b);border:1px solid rgba(245,185,27,.38);box-shadow:0 24px 80px rgba(0,0,0,.58);animation:bio-in .2s ease-out;}
+.bio-modal-close{position:absolute;right:13px;top:7px;border:0;background:none;color:#b9c3cf;font-size:29px;cursor:pointer;}
+.bio-modal-kicker{display:block;color:#d1bd7b;font-size:8px;font-weight:700;letter-spacing:.18em;}
+.bio-modal-panel h2{font:800 35px/.98 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:11px 25px 8px 0;}
+.bio-modal-panel>p{font-size:11px;color:#a9b4c1;line-height:1.7;margin:0 0 18px;}
+.bio-lead-form{display:grid;gap:12px;}
+.bio-lead-form label{display:grid;gap:6px;color:#d0d7df;font-size:10px;font-weight:600;}
+.bio-lead-form input,.bio-lead-form select,.bio-lead-form textarea{width:100%;padding:11px 12px;border:1px solid rgba(255,255,255,.14);border-radius:2px;background:#080e17;color:#f2f5f8;font:12px Inter,Arial,sans-serif;outline:none;}
+.bio-lead-form input:focus,.bio-lead-form select:focus,.bio-lead-form textarea:focus{border-color:rgba(245,185,27,.75);}
+.bio-lead-form input::placeholder,.bio-lead-form textarea::placeholder{color:#778494;}
+.bio-lead-form select:invalid{color:#778494;}.bio-lead-form select option{background:#0b111b;color:#f2f5f8;}.bio-lead-form textarea{resize:vertical;min-height:78px;}
+.bio-submit{width:100%;display:flex;justify-content:space-between;align-items:center;padding:13px 15px;margin-top:1px;border:0;border-radius:2px;background:linear-gradient(100deg,#ffd45e,#e9a800);color:#11151b;font:700 11px Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;}
+.bio-submit span{font-size:17px;}.bio-form-note{text-align:center;color:#7f8b99;font-size:8px;}
+@keyframes bio-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:380px){.bio-modal-panel{padding:26px 17px}.bio-modal-panel h2{font-size:32px}}
