@@ -3,7 +3,7 @@ const toggle = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
 const modal = document.querySelector('#lead-modal');
 const floatButton = document.querySelector('.whatsapp-float');
-const primaryWhatsApp = '5585988276128';
+const primaryWhatsApp = '5584996680649';
 
 function updateHeader() {
   header.classList.toggle('scrolled', window.scrollY > 55);
