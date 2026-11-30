@@ -1,7 +1,7 @@
 const leadModal = document.querySelector('#bio-lead-modal');
 const openLeadButton = document.querySelector('[data-open-lead]');
 const closeLeadButtons = document.querySelectorAll('[data-close-lead]');
-const businessWhatsApp = '5585988276128';
+const businessWhatsApp = '5584996680649';
 
 function openLeadModal() {
   leadModal.classList.add('is-open');
