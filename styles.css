@@ -17,3 +17,13 @@
 .site-header .nav-links a{padding:12px 3px;border-bottom:1px solid rgba(255,255,255,.07);font-size:12px;}
 .site-header .nav-links a:last-child{border-bottom:0;}
 @media(max-width:700px){.site-header{height:78px;}.site-header .header-main{height:78px;}.site-header.scrolled,.site-header.scrolled .header-main{height:56px;}.site-header .menu-toggle{right:18px;width:38px;height:38px;}.site-header.scrolled .menu-toggle{right:18px;}.site-header .nav-bar{right:18px;top:calc(100% - 2px);}.site-header .nav-links{position:static;left:auto;right:auto;top:auto;width:min(260px,calc(100vw - 36px));}.site-header.scrolled .nav-bar{width:auto;padding:0;}}
+
+/* On scroll, leave only the floating gold hamburger; no header band. */
+.site-header.scrolled{height:0;background:transparent;backdrop-filter:none;box-shadow:none;pointer-events:none;}
+.site-header.scrolled .header-main{height:0;min-height:0;overflow:visible;pointer-events:none;}
+.site-header.scrolled .brand{display:none;}
+.site-header.scrolled .menu-toggle{position:fixed;top:15px;right:20px;transform:none;width:34px;height:34px;padding:5px;background:transparent;border:0;border-radius:0;box-shadow:none;pointer-events:auto;}
+.site-header.scrolled .menu-toggle span{width:22px;height:2px;background:#f5c544;box-shadow:0 0 8px rgba(245,185,27,.25);}
+.site-header.scrolled .nav-bar{position:fixed;top:57px;right:20px;width:auto;height:auto;padding:0;pointer-events:auto;}
+.site-header.scrolled .nav-links{background:rgba(13,18,29,.97);}
+@media(max-width:700px){.site-header.scrolled{height:0;}.site-header.scrolled .header-main{height:0;}.site-header.scrolled .menu-toggle{top:12px;right:14px;width:32px;height:32px;}.site-header.scrolled .nav-bar{top:50px;right:14px;width:auto;padding:0;}}
